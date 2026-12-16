@@ -50,17 +50,17 @@
 ```python
 class HemalSureja(DataPerson):
     """Mathematician by training, analyst by trade,
-       ML engineer by obsession."""
+       automation builder by habit."""
 
-    role       = ["Data Analyst", "Data Scientist"]
-    company    = "Dermatouch · D2C Skincare"
+    role       = ["Data Analyst", "Jr. Data Scientist"]
+    company    = "Dermatouch (Wipro Consumer Care) · D2C Skincare"
     base       = "Ahmedabad, India  (remote-friendly)"
     education  = "M.Sc. Big Data Analytics · B.Sc. Mathematics"
 
     daily_stack = ["Python", "SQL", "Power BI", "XGBoost"]
-    ships       = ["forecasts", "anomaly detectors",
+    ships       = ["forecasts", "reconciliation pipelines",
                    "ETL pipelines", "KPI dashboards"]
-    learning    = ["MLOps", "MLflow", "LangChain", "Streamlit"]
+    learning    = ["BigQuery", "dbt", "MLflow", "Streamlit"]
 
     def superpower(self):
         return "finding the ₹ hiding inside the spreadsheet"
@@ -74,12 +74,12 @@ class HemalSureja(DataPerson):
 
 #### ⚡ Right now
 
-🟢 &nbsp;Running **production ML** at Dermatouch  
+🟢 &nbsp;Building **analytics & automation** at Dermatouch  
 📦 &nbsp;SKU **demand forecasting** (ARIMA + XGBoost)  
 🚚 &nbsp;Auditing **7+ courier partners** for billing leaks  
 💬 &nbsp;Building an **NLP sentiment pipeline**  
 📊 &nbsp;Shipping **Power BI KPI** dashboards  
-🧪 &nbsp;Learning **MLflow · LangChain · Streamlit**
+🧪 &nbsp;Learning **BigQuery · dbt · MLflow**
 
 #### 💬 Ask me about
 
@@ -102,10 +102,10 @@ class HemalSureja(DataPerson):
 <table>
 <tr>
 <td align="center" width="16%"><h1>75%</h1><sub>less manual reporting<br/>via ETL automation</sub></td>
-<td align="center" width="16%"><h1>~10%</h1><sub>monthly logistics<br/>cost recovered</sub></td>
+<td align="center" width="16%"><h1>₹41L+</h1><sub>freight overcharges<br/>recovered in 7 months</sub></td>
 <td align="center" width="16%"><h1>30%</h1><sub>fewer overstock<br/>instances</sub></td>
 <td align="center" width="16%"><h1>60+</h1><sub>users on my<br/>production CV model</sub></td>
-<td align="center" width="16%"><h1>10+</h1><sub>BI dashboards<br/>deployed</sub></td>
+<td align="center" width="16%"><h1>10→80%</h1><sub>orders dispatched<br/>within 12 hrs</sub></td>
 <td align="center" width="16%"><h1>1M+</h1><sub>records analysed<br/>in production</sub></td>
 </tr>
 </table>
@@ -118,7 +118,7 @@ class HemalSureja(DataPerson):
 flowchart LR
     A[("🗄️ Raw data<br/>orders · couriers · inventory")] --> B["⚙️ ETL<br/>Python + SQL"]
     B --> C{"🔍 Explore<br/>& validate"}
-    C --> D["🤖 ML models<br/>forecast · anomaly · NLP"]
+    C --> D["🤖 ML models<br/>forecast · classification · NLP"]
     C --> E["📊 BI layer<br/>Power BI KPIs"]
     D --> F[["💰 Business decisions<br/>procure · dispute · optimise"]]
     E --> F
@@ -132,15 +132,15 @@ flowchart LR
 ## 🚀 &nbsp;Featured work &nbsp;<sub><sup>click a project to open the case study</sup></sub>
 
 <details open>
-<summary><b>🚚 Logistics Freight Audit Framework</b> &nbsp;—&nbsp; <code>~10% monthly cost recovery</code> &nbsp;·&nbsp; Dermatouch</summary>
+<summary><b>🚚 Logistics Freight Audit Framework</b> &nbsp;—&nbsp; <code>₹41L+ recovered in 7 months</code> &nbsp;·&nbsp; Dermatouch</summary>
 <br/>
 
 | | |
 |---|---|
 | **Problem** | Courier invoices across 7+ partners were checked by hand — overcharges (weight slabs, RTO fees, duplicate AWBs) slipped through. |
-| **Approach** | Python + SQL pipeline reconciles every invoice line against order/weight master data; rule-based + statistical anomaly detection flags outliers; dispute reports are auto-generated per partner. |
-| **Impact** | **~10% of monthly logistics spend recovered**, audit time cut from days to minutes, Power BI view for finance. |
-| **Stack** | ![](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black) ![](https://img.shields.io/badge/Anomaly%20Detection-8957E5?style=flat-square) |
+| **Approach** | Python + SQL pipeline reconciles every invoice line against order/weight master data; rule-based checks against weight slabs and rate cards flag overcharges; dispute reports are auto-generated per partner. |
+| **Impact** | **₹41L+ recovered in 7 months**, plus **₹13L+ in lost & damaged claims** this financial year; Power BI view of disputes vs credit notes for finance. |
+| **Stack** | ![](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black) ![](https://img.shields.io/badge/Rule--Based%20Audit-8957E5?style=flat-square) |
 
 </details>
 
@@ -171,14 +171,14 @@ flowchart LR
 </details>
 
 <details>
-<summary><b>🏦 Loan Delinquency Prediction</b> &nbsp;—&nbsp; <code>89% accuracy</code> &nbsp;·&nbsp; Hackathon</summary>
+<summary><b>🏦 Loan Delinquency Prediction</b> &nbsp;—&nbsp; <code>F1 79% · AUC 0.97</code> &nbsp;·&nbsp; Hackathon</summary>
 <br/>
 
 | | |
 |---|---|
 | **Problem** | Predict which borrowers will default on a heavily imbalanced dataset. |
 | **Approach** | End-to-end pipeline: feature engineering → SMOTE balancing → XGBoost → decision-threshold tuned for lender risk appetite. |
-| **Impact** | **89% classification accuracy** with a threshold that trades recall vs. false alarms explicitly. |
+| **Impact** | **F1-score 79% and AUC-ROC 0.97** on imbalanced data, with a threshold that trades recall vs. false alarms explicitly. |
 | **Stack** | ![](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![](https://img.shields.io/badge/XGBoost-337AB7?style=flat-square) ![](https://img.shields.io/badge/SMOTE-F7931E?style=flat-square) ![](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white) |
 
 </details>
@@ -326,8 +326,8 @@ LIMIT   1;
 <summary><b>⏱️ 30-second TL;DR</b></summary>
 <br/>
 
-- **1+ year** of production analytics & ML at a fast-growing D2C skincare brand  
-- Proven, **business-measured** wins: cost recovery, overstock reduction, reporting automation  
+- **1.5 years** of production analytics & ML at a fast-growing D2C skincare brand  
+- Proven, **business-measured** wins: cost recovery, 10–15% lower logistics cost, overstock reduction, reporting automation  
 - Comfortable end-to-end: **SQL → Python → model → dashboard → stakeholder**  
 - **Analytics ACE Award** winner, Dermatouch × Wipro Synergy 2026  
 - Based in **Ahmedabad**, open to on-site or remote
